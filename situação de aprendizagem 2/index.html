@@ -1,0 +1,82 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2 class="logo">Meu Portfólio</h2>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="inicio" id="inicio">
+        <div class="conteudo">
+            <h1>Olá, eu sou <span>Gabriel</span></h1>
+            <h2>Estudante de Desenvolvimento de Sistemas</h2>
+            <p>Bem-vindo ao meu portfólio!</p>
+            <a href="#projetos" class="botao">Ver Projetos</a>
+        </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+        <h2>Sobre Mim</h2>
+        <p>Sou estudante de Desenvolvimento de Sistemas e tenho interesse em tecnologia, programação e desenvolvimento de sites.</p>
+    </section>
+
+    <section class="projetos" id="projetos">
+        <h2>Meus Projetos</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="image1.png" alt="Projeto de portfólio">
+                <h3>Projeto 1</h3>
+                <p>Desenvolvimento de um site utilizando HTML e CSS.</p>
+            </div>
+
+            <div class="card">
+                <img src="image2.png" alt="Sistema escolar">
+                <h3>Projeto 2</h3>
+                <p>Criação de um sistema escolar utilizando PHP e MySQL.</p>
+            </div>
+
+            <div class="card">
+                <img src="image3.png" alt="Ambiente de programação">
+                <h3>Projeto 3</h3>
+                <p>Atividades de programação e desenvolvimento web.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contato" id="contato">
+        <h2>Contato</h2>
+        <p>Entre em contato comigo!</p>
+
+        <form action="mailto:SEUEMAIL@gmail.com" method="post" enctype="text/plain">
+            <input type="text" name="nome" placeholder="Digite seu nome" required>
+            <input type="email" name="email" placeholder="Digite seu e-mail" required>
+            <textarea name="mensagem" placeholder="Digite sua mensagem" rows="5" required></textarea>
+            <button type="submit">Enviar E-mail</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 - Meu Portfólio</p>
+    </footer>
+
+</body>
+</html>
